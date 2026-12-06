@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-05T17:15:16+00:00",
+  "checked_at": "2026-12-06T17:12:20+00:00",
   "deals": [
     {
       "id": "tamraght-aisha-feb",
@@ -30,10 +30,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
-      "stay_total_eur": 643.48,
+      "flight_total_eur": 139.66,
+      "stay_total_eur": 635.7,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 784.14,
+      "total_eur": 775.36,
       "room_name": "Standard Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -43,8 +43,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/336939?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 81.82,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 82.15,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-aisha-jan",
@@ -74,10 +74,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
-      "stay_total_eur": 652.67,
+      "flight_total_eur": 133.89,
+      "stay_total_eur": 644.78,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 785.41,
+      "total_eur": 778.67,
       "room_name": "Standard Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -87,8 +87,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/336939?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 80.55,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 80.8,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-redcarpet-feb",
@@ -118,10 +118,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
-      "stay_total_eur": 692.39,
+      "flight_total_eur": 139.66,
+      "stay_total_eur": 684.01,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 833.05,
+      "total_eur": 823.67,
       "room_name": "Standard Single Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -131,8 +131,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/322295?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 78.69,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 79.04,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-epicswell-feb",
@@ -162,10 +162,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
-      "stay_total_eur": 411.83,
+      "flight_total_eur": 139.66,
+      "stay_total_eur": 406.85,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 552.49,
+      "total_eur": 546.51,
       "room_name": "Standard Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -176,7 +176,7 @@
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/331728?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
       "score": 77.92,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-tayri-feb",
@@ -206,10 +206,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
+      "flight_total_eur": 139.66,
       "stay_total_eur": 585.2,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 725.86,
+      "total_eur": 724.86,
       "room_name": "Standard Twin Room Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -219,8 +219,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/336977?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 77.16,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 77.19,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-epicswell-jan",
@@ -250,11 +250,11 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
-      "stay_total_eur": 411.83,
+      "flight_total_eur": 133.89,
+      "stay_total_eur": 406.85,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 544.57,
-      "room_name": "Standard Double Bed Private Shared Bathroom",
+      "total_eur": 540.74,
+      "room_name": "STANDARD DOUBLEBEDPRIVATE SHAREDBATHROOM",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
       "return": "FR3994 \u00b7 14:20\u201318:15",
@@ -264,7 +264,7 @@
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/331728?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
       "score": 76.7,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-redcarpet-jan",
@@ -294,10 +294,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
-      "stay_total_eur": 769.6,
+      "flight_total_eur": 133.89,
+      "stay_total_eur": 760.29,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 902.34,
+      "total_eur": 894.18,
       "room_name": "Standard Twin Room Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -307,8 +307,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/322295?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 74.86,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 75.17,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-anza-feb",
@@ -338,10 +338,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
+      "flight_total_eur": 139.66,
       "stay_total_eur": 1120.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1260.66,
+      "total_eur": 1259.66,
       "room_name": "Deluxe Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -351,8 +351,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/338765?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 58.95,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 58.99,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-anza-jan",
@@ -382,10 +382,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
+      "flight_total_eur": 133.89,
       "stay_total_eur": 1120.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1252.74,
+      "total_eur": 1253.89,
       "room_name": "Deluxe Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -395,8 +395,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/338765?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 58.02,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 57.98,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-orange-feb",
@@ -426,10 +426,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
-      "stay_total_eur": 625.1,
+      "flight_total_eur": 139.66,
+      "stay_total_eur": 617.53,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 765.76,
+      "total_eur": 757.19,
       "room_name": "Standard Twin Room Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -439,8 +439,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/338041?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 68.51,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 68.83,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "agadir-orange-jan",
@@ -470,10 +470,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
-      "stay_total_eur": 625.1,
+      "flight_total_eur": 133.89,
+      "stay_total_eur": 617.53,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 757.84,
+      "total_eur": 751.42,
       "room_name": "Standard Twin Room Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -483,8 +483,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Agadir/338041?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 67.58,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 67.82,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-agachill-feb",
@@ -514,11 +514,11 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
-      "stay_total_eur": 643.48,
+      "flight_total_eur": 139.66,
+      "stay_total_eur": 635.7,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 784.14,
-      "room_name": "BASIC TWINPRIVATE SHAREDBATHROOM",
+      "total_eur": 775.36,
+      "room_name": "Basic Twin Room Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
       "return": "FR3994 \u00b7 14:20\u201318:15",
@@ -527,8 +527,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/339298?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 65.42,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 65.75,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-agachill-jan",
@@ -558,10 +558,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
-      "stay_total_eur": 643.48,
+      "flight_total_eur": 133.89,
+      "stay_total_eur": 635.7,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 776.22,
+      "total_eur": 769.59,
       "room_name": "Basic Twin Room Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -571,8 +571,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/339298?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 64.49,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 64.74,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-blackpearl-feb",
@@ -602,10 +602,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 140.66,
+      "flight_total_eur": 139.66,
       "stay_total_eur": 700.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 840.66,
+      "total_eur": 839.66,
       "room_name": "Standard Single Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -615,8 +615,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/329156?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 62.1,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 62.14,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tamraght-blackpearl-jan",
@@ -646,10 +646,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 132.74,
+      "flight_total_eur": 133.89,
       "stay_total_eur": 700.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 832.74,
+      "total_eur": 833.89,
       "room_name": "Standard Single Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR3995 \u00b7 18:40\u201322:25",
@@ -659,8 +659,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=AGA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Tamraght/329156?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 61.17,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 61.13,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tenerife-alcala-feb",
@@ -690,10 +690,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 142.36,
+      "flight_total_eur": 151.73,
       "stay_total_eur": 1120.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1262.36,
+      "total_eur": 1271.73,
       "room_name": "Standard Single Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR5557 \u00b7 06:25\u201310:45",
@@ -703,8 +703,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=TFS&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Alcal\u00e1, Tenerife/283048?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 44.76,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 44.41,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "gran-canaria-camino-feb",
@@ -734,10 +734,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-02",
-      "flight_total_eur": 105.13,
+      "flight_total_eur": 109.13,
       "stay_total_eur": 1120.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1225.13,
+      "total_eur": 1229.13,
       "room_name": "Basic Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR94 \u00b7 15:40\u201320:00",
@@ -747,8 +747,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=LPA&isReturn=true&departureDateFrom=2027-02-01&departureDateTo=2027-02-01&returnDateFrom=2027-03-01&returnDateTo=2027-03-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Telde, Gran Canaria/282851?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 42.4,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 42.25,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "tenerife-alcala-jan",
@@ -778,10 +778,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 206.83,
+      "flight_total_eur": 218.83,
       "stay_total_eur": 1120.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1326.83,
+      "total_eur": 1338.83,
       "room_name": "Standard Single Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR5557 \u00b7 06:25\u201310:45",
@@ -791,8 +791,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=TFS&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Alcal\u00e1, Tenerife/283048?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 42.08,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 41.63,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "gran-canaria-camino-jan",
@@ -822,10 +822,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 151.73,
+      "flight_total_eur": 148.46,
       "stay_total_eur": 1120.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1271.73,
+      "total_eur": 1268.46,
       "room_name": "Basic Double Bed Private Shared Bathroom",
       "room_type": "private",
       "outbound": "FR7126 \u00b7 05:55\u201310:15",
@@ -835,8 +835,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=LPA&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Telde, Gran Canaria/282851?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 40.74,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 40.86,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "marrakech-kasbah-gym-feb",
@@ -880,7 +880,7 @@
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Marrakech/278537?from=2027-02-01&to=2027-03-01&guests=1&currency=EUR",
       "price_quality": "exact",
       "score": 38.09,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "checked_at": "2026-12-06T17:12:20+00:00"
     },
     {
       "id": "marrakech-kasbah-gym-jan",
@@ -910,10 +910,10 @@
       "origin": "DUB",
       "nights": 28,
       "month": "2027-01",
-      "flight_total_eur": 139.98,
+      "flight_total_eur": 165.98,
       "stay_total_eur": 1431.0,
       "mandatory_fees_eur": 0.0,
-      "total_eur": 1570.98,
+      "total_eur": 1596.98,
       "room_name": "Standard 3 Bed Private Ensuite",
       "room_type": "private",
       "outbound": "FR7378 \u00b7 05:45\u201309:20",
@@ -923,8 +923,8 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=RAK&isReturn=true&departureDateFrom=2027-01-04&departureDateTo=2027-01-04&returnDateFrom=2027-02-01&returnDateTo=2027-02-01&budget=1800",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/property/Marrakech/278537?from=2027-01-04&to=2027-02-01&guests=1&currency=EUR",
       "price_quality": "exact",
-      "score": 34.05,
-      "checked_at": "2026-12-05T17:15:16+00:00"
+      "score": 33.08,
+      "checked_at": "2026-12-06T17:12:20+00:00"
     }
   ],
   "source_errors": [
